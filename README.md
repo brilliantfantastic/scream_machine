@@ -1,8 +1,6 @@
 # 🗣️ SCREAM MACHINE
 
-*Measure the magnitude of your rage. Gamify your primal therapy.*
-
-An arcade-style scream measurement booth. Step in, let it out, get scored.
+*A cathartic measurement device for the apocalypse.*
 
 ## Project Structure
 
